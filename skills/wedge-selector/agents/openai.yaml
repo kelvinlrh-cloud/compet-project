@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wedge Selector"
+  short_description: "Choose the best entry wedge for a track."
+  default_prompt: "Use $wedge-selector to choose the best entry wedge in this track."

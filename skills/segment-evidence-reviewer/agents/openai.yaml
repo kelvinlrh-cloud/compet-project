@@ -1,0 +1,4 @@
+interface:
+  display_name: "Segment Evidence Reviewer"
+  short_description: "Assess whether wedge validation evidence is strong enough."
+  default_prompt: "Use $segment-evidence-reviewer to review whether the wedge validation evidence is strong enough."

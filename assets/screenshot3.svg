@@ -1,0 +1,30 @@
+<svg width="1440" height="960" viewBox="0 0 1440 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="960" rx="36" fill="#E6FFFB"/>
+  <rect x="28" y="28" width="1384" height="904" rx="28" fill="#F8FAFC"/>
+  <rect x="68" y="68" width="610" height="824" rx="30" fill="#042F2E"/>
+  <text x="118" y="138" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="800">From validated wedge to entry MVP</text>
+  <text x="118" y="190" fill="#99F6E4" font-family="Helvetica, Arial, sans-serif" font-size="22">Research, evidence, GTM review, then a narrow first product.</text>
+  <rect x="118" y="256" width="510" height="112" rx="24" fill="#0F766E"/>
+  <text x="154" y="318" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">Current status</text>
+  <text x="154" y="350" fill="#CCFBF1" font-family="Helvetica, Arial, sans-serif" font-size="22">next recommended stage: entry-mvp-planner</text>
+  <rect x="118" y="404" width="510" height="84" rx="22" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="154" y="458" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="26">Segment Research: go</text>
+  <rect x="118" y="510" width="510" height="84" rx="22" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="154" y="564" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="26">Evidence Review: go</text>
+  <rect x="118" y="616" width="510" height="84" rx="22" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="154" y="670" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="26">Business Model: revise</text>
+  <rect x="718" y="68" width="654" height="388" rx="30" fill="#CCFBF1"/>
+  <text x="766" y="136" fill="#042F2E" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="800">Plugin packaging</text>
+  <text x="766" y="206" fill="#115E59" font-family="Helvetica, Arial, sans-serif" font-size="24">- orchestrator plus 9 stage skills</text>
+  <text x="766" y="248" fill="#115E59" font-family="Helvetica, Arial, sans-serif" font-size="24">- copied agent metadata and references</text>
+  <text x="766" y="290" fill="#115E59" font-family="Helvetica, Arial, sans-serif" font-size="24">- local manifest, legal docs, and starter prompts</text>
+  <text x="766" y="332" fill="#115E59" font-family="Helvetica, Arial, sans-serif" font-size="24">- isolated output path under docs/track-workflow</text>
+  <rect x="718" y="492" width="654" height="400" rx="30" fill="#FFFFFF" stroke="#99F6E4" stroke-width="4"/>
+  <text x="766" y="556" fill="#042F2E" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="800">Starter prompts</text>
+  <rect x="766" y="604" width="560" height="66" rx="18" fill="#CCFBF1"/>
+  <text x="796" y="646" fill="#134E4A" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Start a new track-entry workflow.</text>
+  <rect x="766" y="696" width="560" height="66" rx="18" fill="#DCFCE7"/>
+  <text x="796" y="738" fill="#166534" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Continue the current track workflow.</text>
+  <rect x="766" y="788" width="560" height="66" rx="18" fill="#E0F2FE"/>
+  <text x="796" y="830" fill="#0C4A6E" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Inspect the current status and next stage.</text>
+</svg>

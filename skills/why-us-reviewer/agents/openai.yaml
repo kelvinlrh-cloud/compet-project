@@ -1,0 +1,4 @@
+interface:
+  display_name: "Why Us Reviewer"
+  short_description: "Judge whether the team has a credible right to win."
+  default_prompt: "Use $why-us-reviewer to assess why we can credibly win in this wedge."

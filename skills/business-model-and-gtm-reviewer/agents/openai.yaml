@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Model and GTM Reviewer"
+  short_description: "Review acquisition, retention, and monetization logic."
+  default_prompt: "Use $business-model-and-gtm-reviewer to assess business model and go-to-market viability."

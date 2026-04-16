@@ -1,0 +1,42 @@
+<svg width="1440" height="960" viewBox="0 0 1440 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="960" rx="36" fill="#CCFBF1"/>
+  <rect x="28" y="28" width="1384" height="904" rx="28" fill="#F8FAFC"/>
+  <rect x="68" y="68" width="292" height="824" rx="24" fill="#042F2E"/>
+  <text x="104" y="124" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700">Track Workflow</text>
+  <text x="104" y="172" fill="#99F6E4" font-family="Helvetica, Arial, sans-serif" font-size="18">Track thesis to entry MVP</text>
+  <rect x="96" y="222" width="236" height="66" rx="18" fill="#0F766E"/>
+  <text x="126" y="264" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Current Stage</text>
+  <rect x="96" y="316" width="236" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="126" y="354" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="20">Market Thesis</text>
+  <rect x="96" y="394" width="236" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.08"/>
+  <text x="126" y="432" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="20">Competition</text>
+  <rect x="96" y="472" width="236" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.08"/>
+  <text x="126" y="510" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="20">Gap Framing</text>
+  <rect x="392" y="68" width="980" height="172" rx="24" fill="url(#hero)"/>
+  <text x="438" y="136" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="800">Scan the track before you choose the wedge</text>
+  <text x="438" y="188" fill="#CCFBF1" font-family="Helvetica, Arial, sans-serif" font-size="24">The orchestrator keeps stage order, status, and confirmation gates intact.</text>
+  <rect x="392" y="278" width="458" height="310" rx="24" fill="#FFFFFF"/>
+  <text x="428" y="334" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">Why This Stage</text>
+  <text x="428" y="390" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="22">Define the track, assess timing, and</text>
+  <text x="428" y="426" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="22">decide whether the category is worth</text>
+  <text x="428" y="462" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="22">deeper strategic attention.</text>
+  <rect x="882" y="278" width="490" height="310" rx="24" fill="#042F2E"/>
+  <text x="918" y="334" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">Required Inputs</text>
+  <text x="918" y="392" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="22">- track definition or category thesis</text>
+  <text x="918" y="428" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="22">- market notes and observations</text>
+  <text x="918" y="464" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="22">- constraints on entering the market</text>
+  <rect x="392" y="624" width="980" height="220" rx="24" fill="#99F6E4"/>
+  <text x="428" y="680" fill="#042F2E" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">Decisions</text>
+  <rect x="428" y="720" width="162" height="72" rx="20" fill="#16A34A"/>
+  <text x="489" y="764" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="800">GO</text>
+  <rect x="612" y="720" width="206" height="72" rx="20" fill="#F59E0B"/>
+  <text x="662" y="764" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="800">REVISE</text>
+  <rect x="840" y="720" width="180" height="72" rx="20" fill="#DC2626"/>
+  <text x="896" y="764" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="800">STOP</text>
+  <defs>
+    <linearGradient id="hero" x1="392" y1="68" x2="1372" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+</svg>

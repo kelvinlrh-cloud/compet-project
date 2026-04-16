@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitive Landscape Mapper"
+  short_description: "Map players, layers, and market structure."
+  default_prompt: "Use $competitive-landscape-mapper to map the competitive structure of this track."

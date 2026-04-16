@@ -1,0 +1,51 @@
+{
+  "name": "track-workflow",
+  "version": "0.1.0",
+  "description": "A staged track-entry workflow that moves from market thesis to entry MVP.",
+  "author": {
+    "name": "Kelvin",
+    "email": "kelvinlrh-cloud@users.noreply.github.com",
+    "url": "https://github.com/kelvinlrh-cloud"
+  },
+  "homepage": "https://github.com/kelvinlrh-cloud/compet-project",
+  "repository": "https://github.com/kelvinlrh-cloud/compet-project",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "track-workflow",
+    "market-entry",
+    "strategy",
+    "gtm",
+    "mvp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Track Workflow",
+    "shortDescription": "A gated workflow from track thesis to entry MVP.",
+    "longDescription": "Track Workflow packages a nine-stage track-entry workflow for AI agents. It helps teams scan a market, map the competitive landscape, choose a wedge, validate the segment, test GTM logic, and converge on an entry MVP.",
+    "developerName": "Kelvin",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write",
+      "Research",
+      "Planning"
+    ],
+    "websiteURL": "https://github.com/kelvinlrh-cloud/compet-project",
+    "privacyPolicyURL": "https://github.com/kelvinlrh-cloud/compet-project/blob/main/legal/privacy.md",
+    "termsOfServiceURL": "https://github.com/kelvinlrh-cloud/compet-project/blob/main/legal/terms.md",
+    "defaultPrompt": [
+      "Use track-workflow-orchestrator to start a new track-entry workflow.",
+      "Use track-workflow-orchestrator to continue the current track workflow.",
+      "Use track-workflow-orchestrator to inspect status and recommend the next stage."
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": [
+      "./assets/screenshot1.png",
+      "./assets/screenshot2.png",
+      "./assets/screenshot3.png"
+    ]
+  }
+}

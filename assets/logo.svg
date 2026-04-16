@@ -1,0 +1,33 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="64" fill="#F0FDFA"/>
+  <rect x="48" y="48" width="1504" height="804" rx="48" fill="url(#panel)"/>
+  <rect x="120" y="128" width="220" height="220" rx="44" fill="#042F2E"/>
+  <rect x="152" y="160" width="156" height="156" rx="34" fill="url(#iconBg)"/>
+  <path d="M188 212H272" stroke="#F8FAFC" stroke-width="16" stroke-linecap="round"/>
+  <path d="M188 248H252" stroke="#CCFBF1" stroke-width="16" stroke-linecap="round"/>
+  <path d="M188 284H232" stroke="#99F6E4" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="270" cy="282" r="18" fill="#14B8A6"/>
+  <text x="392" y="214" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="74" font-weight="800">Track Workflow</text>
+  <text x="392" y="288" fill="#CCFBF1" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="500">A gated track-entry workflow from market thesis to entry MVP</text>
+  <rect x="120" y="404" width="420" height="304" rx="32" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="160" y="462" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700">Core arc</text>
+  <text x="160" y="520" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="24">1. Scan the track</text>
+  <text x="160" y="566" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="24">2. Map the market</text>
+  <text x="160" y="612" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="24">3. Pick a wedge</text>
+  <text x="160" y="658" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="24">4. Validate and launch</text>
+  <rect x="592" y="404" width="860" height="304" rx="32" fill="#042F2E" fill-opacity="0.28"/>
+  <text x="640" y="466" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700">Workflow promise</text>
+  <text x="640" y="540" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Move from track thesis to</text>
+  <text x="640" y="602" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700">a focused entry MVP</text>
+  <text x="640" y="674" fill="#99F6E4" font-family="Helvetica, Arial, sans-serif" font-size="28">Every stage ends with go, revise, or stop.</text>
+  <defs>
+    <linearGradient id="panel" x1="96" y1="96" x2="1500" y2="804" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="iconBg" x1="152" y1="160" x2="308" y2="316" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+</svg>

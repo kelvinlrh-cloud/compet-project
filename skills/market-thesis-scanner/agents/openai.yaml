@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Thesis Scanner"
+  short_description: "Assess whether a track is worth deeper study."
+  default_prompt: "Use $market-thesis-scanner to evaluate whether this track thesis is worth pursuing."
