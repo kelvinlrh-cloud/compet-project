@@ -2,6 +2,8 @@
 
 Track Workflow is a standalone Codex plugin that packages the staged track-entry workflow built around `b1-track-workflow-orchestrator`.
 
+For stronger competitor analysis in stages such as `b1-competitive-landscape-mapper`, it is recommended to install [Agent Reach](https://github.com/Panniantong/Agent-Reach) and configure XiaoHongShu access ahead of time. Without it, XiaoHongShu and some social-channel signals may be unavailable or treated as lower-confidence evidence.
+
 ## 中文说明
 
 `Track Workflow` 是一个面向赛道进入决策的 Codex 插件。它不是从一个产品点子直接往下做 PRD，而是先回答更上游的问题：这个赛道值不值得进入、当前市场结构如何、哪里存在结构性机会、团队凭什么能切进去、第一步应该从哪个 wedge 切入，以及最终应该落到什么样的 entry MVP。
@@ -12,6 +14,16 @@ Track Workflow is a standalone Codex plugin that packages the staged track-entry
 - 你已经看到了某个市场机会，但还没有明确的切入点
 - 你需要从赛道分析、竞争格局、切口选择一路推进到首个 MVP 范围
 - 你希望把每一步判断都沉淀为结构化文档，而不是停留在口头讨论
+
+### 使用前建议
+
+为了更好完成 `competitive-landscape-mapper` 这类竞品分析阶段，建议额外安装 [`Agent Reach`](https://github.com/Panniantong/Agent-Reach)，并提前完成小红书相关配置。
+
+原因很简单：
+
+- 该阶段会优先使用官网、应用商店和社交渠道信号来判断竞品结构
+- 如果已经配置好 `Agent Reach`，可以更稳定地补充小红书品牌搜索、内容讨论和搜索污染度等信号
+- 如果未安装或未配置，小红书与部分社交证据会降级为弱证据或不可用，竞品分析的完整度会受影响
 
 ### 角色与分工
 
