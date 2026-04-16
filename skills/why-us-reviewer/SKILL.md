@@ -1,5 +1,5 @@
 ---
-name: why-us-reviewer
+name: b1-why-us-reviewer
 description: Use when the user needs to judge whether the team has a credible right to win in a chosen wedge. Best for examining unfair advantages, missing capabilities, and realistic win conditions before investing further.
 ---
 

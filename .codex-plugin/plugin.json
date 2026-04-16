@@ -35,9 +35,9 @@
     "privacyPolicyURL": "https://github.com/kelvinlrh-cloud/compet-project/blob/main/legal/privacy.md",
     "termsOfServiceURL": "https://github.com/kelvinlrh-cloud/compet-project/blob/main/legal/terms.md",
     "defaultPrompt": [
-      "Use track-workflow-orchestrator to start a new track-entry workflow.",
-      "Use track-workflow-orchestrator to continue the current track workflow.",
-      "Use track-workflow-orchestrator to inspect status and recommend the next stage."
+      "Use b1-track-workflow-orchestrator to start a new track-entry workflow.",
+      "Use b1-track-workflow-orchestrator to continue the current track workflow.",
+      "Use b1-track-workflow-orchestrator to inspect status and recommend the next stage."
     ],
     "brandColor": "#0F766E",
     "composerIcon": "./assets/icon.png",

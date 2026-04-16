@@ -1,4 +1,4 @@
 interface:
-  display_name: "Wedge Selector"
+  display_name: "B1 Wedge Selector"
   short_description: "Choose the best entry wedge for a track."
-  default_prompt: "Use $wedge-selector to choose the best entry wedge in this track."
+  default_prompt: "Use $b1-wedge-selector to choose the best entry wedge in this track."

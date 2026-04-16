@@ -1,4 +1,4 @@
 interface:
-  display_name: "Entry MVP Planner"
+  display_name: "B1 Entry MVP Planner"
   short_description: "Converge a validated wedge into an entry MVP."
-  default_prompt: "Use $entry-mvp-planner to turn the approved wedge into an entry MVP feature list."
+  default_prompt: "Use $b1-entry-mvp-planner to turn the approved wedge into an entry MVP feature list."

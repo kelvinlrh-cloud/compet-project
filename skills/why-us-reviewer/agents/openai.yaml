@@ -1,4 +1,4 @@
 interface:
-  display_name: "Why Us Reviewer"
+  display_name: "B1 Why Us Reviewer"
   short_description: "Judge whether the team has a credible right to win."
-  default_prompt: "Use $why-us-reviewer to assess why we can credibly win in this wedge."
+  default_prompt: "Use $b1-why-us-reviewer to assess why we can credibly win in this wedge."

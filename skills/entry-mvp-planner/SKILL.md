@@ -1,5 +1,5 @@
 ---
-name: entry-mvp-planner
+name: b1-entry-mvp-planner
 description: Use when the user needs to turn an approved track-entry thesis into a narrow entry MVP. Best for selecting the first target user and scenario, defining must-have features, naming explicit non-goals, and planning the first launch experiment.
 ---
 

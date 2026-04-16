@@ -1,5 +1,5 @@
 ---
-name: gap-opportunity-framer
+name: b1-gap-opportunity-framer
 description: Use when the user needs to identify underserved opportunities inside an established track. Best for finding weakly served users, scenarios, or jobs and turning those gaps into a prioritized opportunity list.
 ---
 

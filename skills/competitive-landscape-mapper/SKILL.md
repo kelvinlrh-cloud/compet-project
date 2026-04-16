@@ -1,5 +1,5 @@
 ---
-name: competitive-landscape-mapper
+name: b1-competitive-landscape-mapper
 description: Use when the user needs to map the competitive structure of an established track. Best for confirming a competitor set first, then identifying major players, category layers, positioning clusters, value-chain structure, and whether the market has structurally open or closed slots.
 ---
 

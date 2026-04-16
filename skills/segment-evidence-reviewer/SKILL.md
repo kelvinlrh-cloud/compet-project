@@ -1,5 +1,5 @@
 ---
-name: segment-evidence-reviewer
+name: b1-segment-evidence-reviewer
 description: Use when the user needs to assess whether completed wedge-validation research is strong enough to support entry. Best for separating supported claims from weak assumptions, identifying migration signals, and deciding whether to proceed, revise, or stop.
 ---
 

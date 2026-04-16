@@ -1,4 +1,4 @@
 interface:
-  display_name: "Segment Research Planner"
+  display_name: "B1 Segment Research Planner"
   short_description: "Design research to validate a selected wedge."
-  default_prompt: "Use $segment-research-planner to design research for validating this selected wedge."
+  default_prompt: "Use $b1-segment-research-planner to design research for validating this selected wedge."

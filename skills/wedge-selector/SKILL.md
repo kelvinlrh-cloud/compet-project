@@ -1,5 +1,5 @@
 ---
-name: wedge-selector
+name: b1-wedge-selector
 description: Use when the user needs to choose the best narrow entry wedge inside a track. Best for selecting one initial cut, explaining why it beats other options, and defining the first entry hypothesis.
 ---
 

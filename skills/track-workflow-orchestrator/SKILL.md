@@ -1,5 +1,5 @@
 ---
-name: track-workflow-orchestrator
+name: b1-track-workflow-orchestrator
 description: Use when the user wants to start, continue, or manage a staged track-entry workflow that moves from track thesis to entry MVP. Coordinates workflow state, initializes files under docs/track-workflow, routes to the correct stage skill, and enforces stop-and-confirm behavior after each stage.
 ---
 
@@ -100,8 +100,8 @@ When orchestrating, keep the message short and structured:
 
 The workflow completes only when:
 
-- `entry-mvp-planner` returns `go`
+- `b1-entry-mvp-planner` returns `go`
 - the entry MVP feature list is present in `09-entry-mvp-planner.md`
 - `overall_status` is updated to `completed`
 
-If `entry-mvp-planner` returns `revise` or `stop`, the workflow is not complete.
+If `b1-entry-mvp-planner` returns `revise` or `stop`, the workflow is not complete.

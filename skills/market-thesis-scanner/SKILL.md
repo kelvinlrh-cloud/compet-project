@@ -1,5 +1,5 @@
 ---
-name: market-thesis-scanner
+name: b1-market-thesis-scanner
 description: Use when the user needs to define a track clearly and judge whether it is worth deeper study. Best for scanning why-now drivers, market maturity, structural tailwinds and headwinds, and deciding whether the track deserves further workflow attention.
 ---
 

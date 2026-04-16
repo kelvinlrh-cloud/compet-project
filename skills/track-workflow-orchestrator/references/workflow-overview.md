@@ -2,15 +2,15 @@
 
 This workflow moves a product manager from a track thesis to an entry MVP through nine gated stages:
 
-1. `market-thesis-scanner`
-2. `competitive-landscape-mapper`
-3. `gap-opportunity-framer`
-4. `wedge-selector`
-5. `why-us-reviewer`
-6. `segment-research-planner`
-7. `segment-evidence-reviewer`
-8. `business-model-and-gtm-reviewer`
-9. `entry-mvp-planner`
+1. `b1-market-thesis-scanner`
+2. `b1-competitive-landscape-mapper`
+3. `b1-gap-opportunity-framer`
+4. `b1-wedge-selector`
+5. `b1-why-us-reviewer`
+6. `b1-segment-research-planner`
+7. `b1-segment-evidence-reviewer`
+8. `b1-business-model-and-gtm-reviewer`
+9. `b1-entry-mvp-planner`
 
 State model:
 

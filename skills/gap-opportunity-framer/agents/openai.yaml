@@ -1,4 +1,4 @@
 interface:
-  display_name: "Gap Opportunity Framer"
+  display_name: "B1 Gap Opportunity Framer"
   short_description: "Identify underserved gaps inside an established track."
-  default_prompt: "Use $gap-opportunity-framer to identify and frame opportunity gaps in this track."
+  default_prompt: "Use $b1-gap-opportunity-framer to identify and frame opportunity gaps in this track."

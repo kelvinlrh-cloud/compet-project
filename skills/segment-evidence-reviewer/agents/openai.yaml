@@ -1,4 +1,4 @@
 interface:
-  display_name: "Segment Evidence Reviewer"
+  display_name: "B1 Segment Evidence Reviewer"
   short_description: "Assess whether wedge validation evidence is strong enough."
-  default_prompt: "Use $segment-evidence-reviewer to review whether the wedge validation evidence is strong enough."
+  default_prompt: "Use $b1-segment-evidence-reviewer to review whether the wedge validation evidence is strong enough."

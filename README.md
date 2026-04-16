@@ -1,6 +1,6 @@
 # Track Workflow
 
-Track Workflow is a standalone Codex plugin that packages the staged track-entry workflow built around `track-workflow-orchestrator`.
+Track Workflow is a standalone Codex plugin that packages the staged track-entry workflow built around `b1-track-workflow-orchestrator`.
 
 ## 中文说明
 
@@ -19,7 +19,7 @@ Track Workflow is a standalone Codex plugin that packages the staged track-entry
 
 - `Product Manager`
   负责给出问题背景、补充材料、确认阶段输出，并在每个阶段结束时决定是 `go`、`revise` 还是 `stop`
-- `track-workflow-orchestrator`
+- `b1-track-workflow-orchestrator`
   作为控制平面，负责初始化 `docs/track-workflow/`、读取状态文件、判断当前阶段、说明本阶段输入输出，并在每一阶段结束后更新状态并强制停下等待确认
 - `Stage Skills`
   负责完成具体分析任务，每个阶段只做自己该做的判断，不越权跳到后续阶段
@@ -28,23 +28,23 @@ Track Workflow is a standalone Codex plugin that packages the staged track-entry
 
 整个 workflow 分为 9 个阶段：
 
-1. `market-thesis-scanner`
+1. `b1-market-thesis-scanner`
    先判断这个赛道是否值得研究，核心是赛道定义、why now、成熟度、结构性驱动因素。
-2. `competitive-landscape-mapper`
+2. `b1-competitive-landscape-mapper`
    梳理竞争格局，明确主要玩家、品类层次、定位分层和价值链结构。
-3. `gap-opportunity-framer`
+3. `b1-gap-opportunity-framer`
    从市场现状里识别弱供给、弱满足或结构性空档，形成可进入的机会列表。
-4. `wedge-selector`
+4. `b1-wedge-selector`
    从多个 gap 中选择一个最适合切入的 wedge，而不是同时追多个方向。
-5. `why-us-reviewer`
+5. `b1-why-us-reviewer`
    审查团队为什么能在这个 wedge 里赢，避免“市场有机会，但不是我们来做”的误判。
-6. `segment-research-planner`
+6. `b1-segment-research-planner`
    为已选 wedge 设计验证研究，包括筛选标准、访谈提纲、记录模板和结果模板。
-7. `segment-evidence-reviewer`
+7. `b1-segment-evidence-reviewer`
    审核研究结果是否足够支撑进入该 wedge，重点看迁移信号、反证和关键假设是否被验证。
-8. `business-model-and-gtm-reviewer`
+8. `b1-business-model-and-gtm-reviewer`
    评估 acquisition、retention、monetization 和 distribution 风险，确认它是否不仅是一个好产品点子，还是一个能跑通的生意。
-9. `entry-mvp-planner`
+9. `b1-entry-mvp-planner`
    把通过验证的 wedge 收敛成第一版 entry MVP，定义目标用户、核心场景、must-have、non-goals 和首轮实验计划。
 
 ### 产出物
@@ -65,7 +65,7 @@ Track Workflow is a standalone Codex plugin that packages the staged track-entry
 最常见的使用方式如下：
 
 1. 安装 plugin 并启用它
-2. 在 Codex 中调用 `track-workflow-orchestrator`
+2. 在 Codex 中调用 `b1-track-workflow-orchestrator`
 3. 用一句话或几段话说明你要研究的赛道
 4. 让 orchestrator 初始化或恢复 `docs/track-workflow/`
 5. 按阶段推进，每个阶段结束后人工决定下一步是 `go`、`revise` 还是 `stop`
@@ -73,7 +73,7 @@ Track Workflow is a standalone Codex plugin that packages the staged track-entry
 
 推荐的启动方式示例：
 
-- “用 `track-workflow-orchestrator` 帮我启动一个新的赛道进入 workflow，研究 AI 塔罗赛道。”
+- “用 `b1-track-workflow-orchestrator` 帮我启动一个新的赛道进入 workflow，研究 AI 塔罗赛道。”
 - “继续当前的 track workflow，并告诉我下一阶段应该做什么。”
 - “检查 `docs/track-workflow/` 的当前状态，判断是否该进入 wedge 选择。”
 
@@ -91,23 +91,23 @@ Track Workflow is a standalone Codex plugin that packages the staged track-entry
 
 ## What It Includes
 
-- `track-workflow-orchestrator` as the control-plane skill
+- `b1-track-workflow-orchestrator` as the control-plane skill
 - nine stage skills for track scanning, wedge selection, validation, GTM review, and entry MVP planning
 - copied `agents/` and `references/` folders for each packaged skill
 - plugin manifest, assets, and legal docs for local installation
 
 ## Included Skills
 
-- `track-workflow-orchestrator`
-- `market-thesis-scanner`
-- `competitive-landscape-mapper`
-- `gap-opportunity-framer`
-- `wedge-selector`
-- `why-us-reviewer`
-- `segment-research-planner`
-- `segment-evidence-reviewer`
-- `business-model-and-gtm-reviewer`
-- `entry-mvp-planner`
+- `b1-track-workflow-orchestrator`
+- `b1-market-thesis-scanner`
+- `b1-competitive-landscape-mapper`
+- `b1-gap-opportunity-framer`
+- `b1-wedge-selector`
+- `b1-why-us-reviewer`
+- `b1-segment-research-planner`
+- `b1-segment-evidence-reviewer`
+- `b1-business-model-and-gtm-reviewer`
+- `b1-entry-mvp-planner`
 
 ## Workflow Stages
 
@@ -134,7 +134,7 @@ This plugin writes workflow artifacts under `docs/track-workflow/`, including:
 
 1. Place this folder where Codex can load local plugins.
 2. Install the plugin.
-3. Invoke `track-workflow-orchestrator` to start or resume the workflow.
+3. Invoke `b1-track-workflow-orchestrator` to start or resume the workflow.
 
 ## Note
 

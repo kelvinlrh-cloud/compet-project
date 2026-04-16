@@ -1,4 +1,4 @@
 interface:
-  display_name: "Track Workflow Orchestrator"
+  display_name: "B1 Track Workflow Orchestrator"
   short_description: "Manage staged track-entry product workflows."
-  default_prompt: "Use $track-workflow-orchestrator to start or continue a staged track-entry workflow."
+  default_prompt: "Use $b1-track-workflow-orchestrator to start or continue a staged track-entry workflow."

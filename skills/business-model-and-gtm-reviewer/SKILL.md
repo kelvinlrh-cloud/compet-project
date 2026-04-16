@@ -1,5 +1,5 @@
 ---
-name: business-model-and-gtm-reviewer
+name: b1-business-model-and-gtm-reviewer
 description: Use when the user needs to assess whether a validated wedge can actually be acquired, retained, and monetized. Best for reviewing GTM motion, cold-start logic, monetization options, distribution risks, and kill criteria before planning the entry MVP.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: segment-research-planner
+name: b1-segment-research-planner
 description: Use when the user needs to design research for validating a selected wedge. Best for defining segment screeners, wedge-specific interview questions, validation hypotheses, and results templates for later evidence review.
 ---
 
